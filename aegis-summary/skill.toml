@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-summary"
+version = "3.0.0"
+author = "aegisCode"
+description = "System documentation and summary: README orchestration, API docs, design docs, release notes, Mermaid diagrams."
+category = "design"
+enabled = true
+triggers = ["summary", "documentation", "readme", "changelog", "mermaid", "adr", "architecture decision", "release notes", "api docs", "tech spec", "diagram", "doc", "spec", "technical writing", "wiki", "apidoc", "swagger", "openapi", "storybook", "contributing", "onboarding doc", "runbook", "sla"]
+composes_with = ["aegis-architect", "aegis-tasarim", "aegis-backend", "aegis-cleaner"]

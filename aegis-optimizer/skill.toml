@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-optimizer"
+version = "3.0.0"
+author = "aegisCode"
+description = "Performance optimization: query tuning, index optimization, bundle reduction, caching, k6 load testing, memory leak diagnostics."
+category = "ops"
+enabled = true
+triggers = ["optimize", "performance", "slow", "benchmark", "caching", "load test", "profiling", "memory leak", "latency", "bottleneck", "bundle size", "ssr", "hydration", "speed", "fast", "efficient", "improve", "runtime", "render", "build optimization", "tree shaking", "code splitting", "lazy loading", "critical path", "pipeline", "query plan", "throughput", "concurrency"]
+composes_with = ["aegis-database", "aegis-devops", "aegis-analyzer", "aegis-backend"]

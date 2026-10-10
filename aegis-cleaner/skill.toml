@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-cleaner"
+version = "3.0.0"
+author = "aegisCode"
+description = "Code refactoring and tech debt mitigation: code smells, fp-ts transforms, dead code pruning, dependency audit."
+category = "quality"
+enabled = true
+triggers = ["clean", "refactor", "lint", "format", "tech debt", "code smells", "prune", "dead code", "modernize", "migration", "deprecation", "dependency audit", "cleanup", "tidy", "organize", "restructure", "reorganize", "simplify", "deduplicate", "consolidate", "unused", "deprecated", "codemod", "transformation"]
+composes_with = ["aegis-reviewer", "aegis-analyzer", "aegis-backend", "aegis-optimizer"]

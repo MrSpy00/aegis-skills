@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-skillfind"
+version = "3.0.0"
+author = "aegisCode"
+description = "Scans project structure to discover and recommend relevant aegisCode skills for the current workspace."
+category = "orchestration"
+enabled = true
+triggers = ["skillfind", "discover-skills", "detect-tech", "recommend skill", "find skill", "what skill", "scan project", "tech stack", "skill discovery", "suggest skills", "skill match", "which skill", "tech detection", "recommendation", "skill suggestion", "analyze project", "detect framework", "detect language", "project scan"]
+composes_with = ["aegis-godskill", "aegis-agent"]

@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-reviewer"
+version = "3.0.0"
+author = "aegisCode"
+description = "Code review excellence: PR quality gates, performance/security checks, style compliance, structured feedback."
+category = "quality"
+enabled = true
+triggers = ["reviewer", "review", "pr review", "code review", "quality gate", "feedback", "pull request", "diff review", "approve", "changes requested", "peer review", "qa review", "code quality", "review feedback", "review changes", "approval", "merge check", "pre-merge", "checklist", "lint review", "style check"]
+composes_with = ["aegis-analyzer", "aegis-test", "aegis-cleaner", "aegis-architect"]

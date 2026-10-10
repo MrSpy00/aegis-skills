@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-architect"
+version = "3.0.0"
+author = "aegisCode"
+description = "System architecture and design: DDD, C4 container mapping, microservices, event-driven, monorepo, Terraform IaC."
+category = "engineering"
+enabled = true
+triggers = ["architecture", "system design", "ddd", "c4 model", "c4", "microservices", "monorepo", "terraform", "event driven", "event sourcing", "domain driven", "bounded context", "hexagonal", "clean architecture", "soa", "service mesh", "adr", "aggregate", "ubiquitous language", "cqrs", "diagram", "mermaid"]
+composes_with = ["aegis-backend", "aegis-database", "aegis-devops", "aegis-cleaner", "aegis-summary"]

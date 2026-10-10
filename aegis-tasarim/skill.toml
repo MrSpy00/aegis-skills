@@ -1,0 +1,10 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-tasarim"
+version = "3.0.0"
+author = "aegisCode"
+description = "Premium frontend design and UI engineering: visual identity, UI/UX refinement, motion principles, high-craft UI iteration."
+category = "design"
+enabled = true
+triggers = ["tasarim", "ui", "ux", "css", "animation", "style", "3d", "webgl", "three.js", "motion", "framer-motion", "animejs", "scroll", "gsap", "tailwind", "design system", "component library", "responsive", "glassmorphism", "frontend", "react", "vue", "angular", "svelte", "component design", "pixel perfect", "prototype", "figma", "sketch", "adobe xd", "color palette", "typography", "spacing", "grid", "layout design", "mobile first", "dark mode", "theme", "micro-interaction", "transition", "easing", "keyframe", "bezel", "neomorphism", "material design"]
+composes_with = ["aegis-fullstackengineer", "aegis-summary", "aegis-reviewer", "aegis-analyzer"]
+references = ["reference/adapt.md", "reference/animate.md", "reference/audit.md", "reference/bolder.md", "reference/brand.md", "reference/clarify.md", "reference/codex.md", "reference/colorize.md", "reference/craft.md", "reference/critique.md", "reference/delight.md", "reference/distill.md", "reference/document.md", "reference/extract.md", "reference/harden.md", "reference/hooks.md", "reference/init.md", "reference/interaction-design.md", "reference/layout.md", "reference/live.md", "reference/onboard.md", "reference/optimize.md", "reference/overdrive.md", "reference/polish.md", "reference/product.md", "reference/quieter.md", "reference/shape.md", "reference/typeset.md"]

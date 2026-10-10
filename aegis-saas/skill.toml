@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-saas"
+version = "3.0.0"
+author = "aegisCode"
+description = "SaaS product engineering: subscription billing (Stripe/PayPal), onboarding, CRO, analytics, MRR/LTV/CAC/Churn."
+category = "ops"
+enabled = true
+triggers = ["saas", "billing", "stripe", "paypal", "subscription", "mrr", "ltv", "cac", "churn", "cro", "onboarding", "pricing", "revenue", "analytics event", "payment", "paddle", "lemonsqueezy", "payment gateway", "refund", "invoice", "business model", "metered billing", "usage based", "tier", "freemium", "trial", "dunning", "renewal"]
+composes_with = ["aegis-backend", "aegis-optimizer", "aegis-analyzer", "aegis-summary"]

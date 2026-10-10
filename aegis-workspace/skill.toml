@@ -1,0 +1,9 @@
+name = "aegis-workspace"
+version = "1.0.0"
+author = "aegisCode"
+description = "Multi-repository workspace management engine with parallel operations"
+category = "orchestration"
+enabled = true
+triggers = ["workspace", "multi-repo", "cross-repo", "git workspace", "project management", "monorepo"]
+composes_with = ["aegis-all", "aegis-agent"]
+references = []

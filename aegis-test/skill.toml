@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-test"
+version = "3.0.0"
+author = "aegisCode"
+description = "Quality assurance and TDD: Red-Green-Refactor, unit tests, Playwright E2E, visual diff, k6 load testing."
+category = "quality"
+enabled = true
+triggers = ["test", "tdd", "unit test", "e2e", "playwright", "visual regression", "qa", "assertion", "integration test", "jest", "vitest", "coverage", "mock", "testing", "test case", "spec", "cypress", "selenium", "test runner", "snapshot", "stub", "fixture", "test coverage", "contract test", "smoke test", "regression"]
+composes_with = ["aegis-reviewer", "aegis-optimizer", "aegis-analyzer", "aegis-cleaner"]

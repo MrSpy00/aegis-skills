@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-agent"
+version = "3.0.0"
+author = "aegisCode"
+description = "Multi-agent orchestration, parallel subagent dispatching, memory architectures, browser automation via CDP."
+category = "orchestration"
+enabled = true
+triggers = ["agent", "subagent", "orchestrator", "parallel agents", "memory system", "prompt optimize", "browser use", "cdp", "multi-agent", "subagent dispatch", "agent workflow", "prompt tuning", "ai agent", "llm agent", "agent orchestration", "workflow", "planning", "task decomposition", "agent communication", "human-in-loop", "agent memory", "context management", "tool use", "agent routing"]
+composes_with = ["aegis-godskill", "aegis-reviewer", "aegis-optimizer", "aegis-analyzer"]

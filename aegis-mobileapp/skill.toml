@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-mobileapp"
+version = "3.0.0"
+author = "aegisCode"
+description = "Mobile app engineering: iOS native (SwiftUI/UIKit), Android native (Compose/XML), React Native, Flutter, native bridges."
+category = "mobile"
+enabled = true
+triggers = ["mobile", "ios", "android", "flutter", "react-native", "expo", "swiftui", "kotlin", "compose", "native bridge", "mobile dev", "app dev", "swift", "kotlin", "jetpack", "dart", "ionic", "capacitor", "pwa", "app store", "play store", "mobile ui", "push notification", "offline sync", "deep link"]
+composes_with = ["aegis-backend", "aegis-test", "aegis-tasarim", "aegis-optimizer"]

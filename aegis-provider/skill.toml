@@ -1,0 +1,9 @@
+name = "aegis-provider"
+version = "1.0.0"
+author = "aegisCode"
+description = "Provider model discovery, cost analysis, and benchmarking for 40+ LLM providers"
+category = "operations"
+enabled = true
+triggers = ["provider", "model", "LLM", "discovery", "cost", "benchmark", "router", "API key", "token", "pricing", "model list"]
+composes_with = ["aegis-config", "aegis-eval"]
+references = []

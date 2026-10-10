@@ -1,0 +1,8 @@
+name = "aegis-all"
+version = "3.0.0"
+author = "aegisCode"
+description = "Master orchestration skill; applies the complete unified suite on any coding/design/review/optimization task."
+category = "orchestration"
+enabled = true
+triggers = ["aegis", "aegis-all", "develop", "project", "application", "feature", "system", "fullstack", "build", "create", "implement", "deliverable", "codebase", "software", "engineering", "full lifecycle", "init", "scaffold", "new project", "greenfield", "from scratch", "complete app", "full solution"]
+composes_with = ["aegis-architect", "aegis-backend", "aegis-tasarim", "aegis-reviewer", "aegis-test", "aegis-optimizer", "aegis-database", "aegis-devops", "aegis-cleaner", "aegis-analyzer", "aegis-agent", "aegis-saas", "aegis-summary"]

@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-backend"
+version = "3.0.0"
+author = "aegisCode"
+description = "Premium backend engineering: REST/GraphQL/gRPC/tRPC, auth, rate-limiting, fp error handling, middleware."
+category = "engineering"
+enabled = true
+triggers = ["backend", "api", "router", "controller", "middleware", "rate limit", "webhook", "graphql", "grpc", "trpc", "rest", "express", "fastify", "dependency injection", "auth", "authentication", "authorization", "jwt", "oauth", "session", "validation", "serializer", "error handling", "health check"]
+composes_with = ["aegis-architect", "aegis-reviewer", "aegis-database", "aegis-test", "aegis-cleaner"]

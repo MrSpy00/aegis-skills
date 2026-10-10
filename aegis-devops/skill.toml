@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-devops"
+version = "3.0.0"
+author = "aegisCode"
+description = "CI/CD, infrastructure, and observability: pipelines, containers, Kubernetes, GitOps, IaC, tracing, FinOps."
+category = "ops"
+enabled = true
+triggers = ["devops", "ci/cd", "pipeline", "kubernetes", "k8s", "docker", "gitops", "observability", "finops", "helm", "argocd", "monitoring", "grafana", "prometheus", "terraform", "bicep", "cloud", "azure", "aws", "gcp", "iac", "ansible", "pulumi", "circleci", "github actions", "jenkins", "deployment", "release", "rollback", "canary", "blue green"]
+composes_with = ["aegis-architect", "aegis-optimizer", "aegis-analyzer", "aegis-database"]

@@ -1,0 +1,9 @@
+name = "aegis-eval"
+version = "1.0.0"
+author = "aegisCode"
+description = "SWE-bench and LiveCodeBench evaluation harness for AI coding agents"
+category = "quality"
+enabled = true
+triggers = ["eval", "evaluate", "benchmark", "swe-bench", "livecodebench", "score", "pass-at-k", "harness", "test suite"]
+composes_with = ["aegis-test", "aegis-agent", "aegis-provider"]
+references = []

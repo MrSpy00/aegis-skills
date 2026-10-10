@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-fullstackengineer"
+version = "3.0.0"
+author = "aegisCode"
+description = "Full-stack engineering; integrates frontend styling with backend processing for unified feature delivery."
+category = "engineering"
+enabled = true
+triggers = ["fullstack", "full-stack", "feature dev", "end-to-end", "frontend backend", "api integration", "full stack", "full-stack feature", "stack", "web dev", "full-stack dev", "fullstack development", "frontend + backend", "api routes", "server actions", "ssr", "client server", "full stack application", "monolith", "integration", "fullstack feature", "crud", "rest api", "data flow"]
+composes_with = ["aegis-tasarim", "aegis-backend", "aegis-database", "aegis-test", "aegis-optimizer", "aegis-analyzer"]

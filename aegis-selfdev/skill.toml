@@ -1,0 +1,9 @@
+name = "aegis-selfdev"
+version = "1.0.0"
+author = "aegisCode"
+description = "Self-Development Mode — aegis evolves its own source code with controlled evolution cycle"
+category = "self-development"
+enabled = true
+triggers = ["selfdev", "self-dev", "evolve", "evolution", "self-improve", "cargo check", "cargo clippy", "analyze workspace", "refactor-self"]
+composes_with = ["aegis-test", "aegis-cleaner", "aegis-optimizer"]
+references = []

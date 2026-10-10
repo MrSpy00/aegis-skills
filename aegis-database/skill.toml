@@ -1,0 +1,9 @@
+# skill.toml — aegisCode skill loader manifest.
+name = "aegis-database"
+version = "3.0.0"
+author = "aegisCode"
+description = "Database engineering: PostgreSQL/MySQL schema modeling, indexing, migrations, connection pooling, NoSQL patterns."
+category = "engineering"
+enabled = true
+triggers = ["database", "sql", "schema", "postgres", "mysql", "indexing", "migration", "nosql", "query", "orm", "prisma", "drizzle", "connection pool", "sqlite", "mongodb", "redis", "dynamodb", "cassandra", "data model", "entity relationship", "er-diagram", "normalization", "transaction", "trigger", "view", "stored procedure", "sharding", "replication"]
+composes_with = ["aegis-architect", "aegis-backend", "aegis-optimizer", "aegis-analyzer", "aegis-cleaner"]
