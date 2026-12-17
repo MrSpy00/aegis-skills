@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-analyzer"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Code diagnostics and security audit: OWASP, vulnerability scanning, static analysis, log tracing, incident diagnostics."
 category = "quality"
 enabled = true

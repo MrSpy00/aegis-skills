@@ -2,10 +2,10 @@
 name: aegis-vmware
 description: Use when working with VMware Workstation Pro on Windows — detecting, installing, repairing, or verifying the MCP control plane; vmrest/vmrun/vmcli failures; listing, powering, snapshotting, cloning, or provisioning VMs; running guest commands or transferring files; or managing a Linux/Windows VM fleet.
 version: 1.1.0
-author: aegisCode
+author: aegis
 ---
 
-# Aegis VMware
+# aegis VMware
 
 Portable control plane for **VMware Workstation Pro** on Windows. It owns detection,
 installation, health, repair, guest operations, unattended provisioning, and fleet

@@ -1,8 +1,8 @@
 ---
 name: aegis-agent
-description: "Aegis AI Agent Orchestration & Systems Guide. Handles multi-agent workflows, parallel subagent dispatching, prompt tuning, long-term memory architectures, and browser automation via CDP."
+description: "aegis AI Agent Orchestration & Systems Guide. Handles multi-agent workflows, parallel subagent dispatching, prompt tuning, long-term memory architectures, and browser automation via CDP."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "agent"
   - "subagent"
@@ -14,7 +14,7 @@ triggers:
   - "cdp"
 ---
 
-# 🤖 Aegis AI Agent Orchestration & Systems Kılavuzu (v2.0)
+# 🤖 aegis AI Agent Orchestration & Systems Kılavuzu (v2.0)
 
 Bu beceri; otonom yapay zeka ajanlarının, çoklu ajan sistemlerinin (multi-agent) ve otonom tarayıcı kontrol mekanizmalarının entegrasyonu, bellek ve prompt yönetimi için oluşturulmuştur.
 

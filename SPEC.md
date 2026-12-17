@@ -27,7 +27,7 @@ aegis-skills/
 name: <skill-name>              # must match directory name
 description: "<one-line summary>"
 version: "<semver>"
-author: aegisCode
+author: aegis
 triggers:                       # keyword list for auto-activation
   - "keyword1"
   - "keyword2"
@@ -39,7 +39,7 @@ triggers:                       # keyword list for auto-activation
 ```toml
 name = "<skill-name>"
 version = "<semver>"
-author = "aegisCode"
+author = "aegis"
 description = "<one-line summary>"
 category = "<orchestration|engineering|quality|ops|design|mobile>"
 enabled = true

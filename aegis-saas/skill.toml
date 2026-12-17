@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-saas"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "SaaS product engineering: subscription billing (Stripe/PayPal), onboarding, CRO, analytics, MRR/LTV/CAC/Churn."
 category = "ops"
 enabled = true

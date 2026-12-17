@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-optimizer"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Performance optimization: query tuning, index optimization, bundle reduction, caching, k6 load testing, memory leak diagnostics."
 category = "ops"
 enabled = true

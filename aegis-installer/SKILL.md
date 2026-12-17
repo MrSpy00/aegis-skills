@@ -1,8 +1,8 @@
 ---
 name: aegis-installer
-description: "Aegis Fleet Installer. Detects every installed AI client on this machine (OpenCode, Command Code, Hermes, Antigravity, agy, Gemini, Codex, Claude, Cursor, Goose, Crush, Kilo, Devin) and installs, verifies, repairs or removes MCP servers, skills and CLI tools across all of them without collisions. Use whenever the user says install/set up/add a skill, MCP server, tool, plugin or CLI and expects it to work in every agent, or asks to check/fix/repair existing MCP or skill setup."
+description: "aegis Fleet Installer. Detects every installed AI client on this machine (OpenCode, Command Code, Hermes, Antigravity, agy, Gemini, Codex, Claude, Cursor, Goose, Crush, Kilo, Devin) and installs, verifies, repairs or removes MCP servers, skills and CLI tools across all of them without collisions. Use whenever the user says install/set up/add a skill, MCP server, tool, plugin or CLI and expects it to work in every agent, or asks to check/fix/repair existing MCP or skill setup."
 version: 1.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "install"
   - "kur"
@@ -22,7 +22,7 @@ triggers:
   - "verify"
 ---
 
-# Aegis Fleet Installer
+# aegis Fleet Installer
 
 One skill for installing anything agent-related across every client on the machine, the same way, every time, with verification and rollback.
 

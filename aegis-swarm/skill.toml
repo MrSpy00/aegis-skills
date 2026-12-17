@@ -1,6 +1,6 @@
 name = "aegis-swarm"
 version = "0.1.0"
-author = "aegisCode"
+author = "aegis"
 description = "Parallel multi-agent orchestration for OpenCode and MCP clients: planner splits tasks, role-specific workers execute concurrently with isolated file ownership."
 category = "orchestration"
 enabled = true

@@ -2,7 +2,7 @@
 name: aegis-gamedev
 description: "Portable game-development router. Use when the task involves a game, level, player controller, enemy/boss AI, HUD/menu, shader, particle, physics, save system, multiplayer, input/rebinding, animation, audio, pixel art, 3D asset, engine export, store build, playtest, balancing, game trailer, or game web demo across Godot, Unity, Unreal, three.js, Phaser, PixiJS, Roblox, Defold, LÖVE, pygame, Ebitengine, or Bevy. Triggers: oyun, oyun geliştirme, game dev, gamedev, game design, level design, prototip oyun, oynanış, boss, düşman AI, platformer, roguelike, RPG, tower defense, kart oyunu, visual novel."
 version: 1.0.0
-author: aegisCode
+author: aegis
 ---
 
 # aegis-gamedev — Master Game-Development Router

@@ -1,8 +1,8 @@
 ---
 name: aegis-tasarim
-description: "Aegis Premium Tasarım ve Arayüz Geliştirme Kılavuzu. Distinctive production-grade frontend design, visual identity, UI/UX refinement, and Kyle Zantos' motion principles. Operates custom subcommands (craft, shape, critique, audit, polish, animate, live, etc.) for high-craft UI iteration."
+description: "aegis Premium Tasarım ve Arayüz Geliştirme Kılavuzu. Distinctive production-grade frontend design, visual identity, UI/UX refinement, and Kyle Zantos' motion principles. Operates custom subcommands (craft, shape, critique, audit, polish, animate, live, etc.) for high-craft UI iteration."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "tasarim"
   - "ui"
@@ -20,7 +20,7 @@ triggers:
   - "gsap"
 ---
 
-# 🎨 Aegis Premium Tasarım & Arayüz Geliştirme Kılavuzu (v2.0)
+# 🎨 aegis Premium Tasarım & Arayüz Geliştirme Kılavuzu (v2.0)
 
 Bu beceri, sıradan ve şablonlaşmış "yapay zeka tasarımı" (AI slop) görünümünden uzak, özgün, yüksek zanaat ve marka kimliği taşıyan arayüzler tasarlamak ve bunları üretime hazır mükemmel kod kalitesiyle hayata geçirmek için oluşturulmuştur.
 

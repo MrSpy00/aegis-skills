@@ -1,8 +1,8 @@
 ---
 name: aegis-optimizer
-description: "Aegis Performance Optimization Guide. Focuses on database query tuning, index optimization, frontend bundle reduction, SSR/hydration performance, caching strategies, load testing (k6), memory leak diagnostics, and latency auditing."
+description: "aegis Performance Optimization Guide. Focuses on database query tuning, index optimization, frontend bundle reduction, SSR/hydration performance, caching strategies, load testing (k6), memory leak diagnostics, and latency auditing."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "optimize"
   - "performance"
@@ -14,7 +14,7 @@ triggers:
   - "memory leak"
 ---
 
-# ⚡ Aegis Performance Optimization Kılavuzu (v2.0)
+# ⚡ aegis Performance Optimization Kılavuzu (v2.0)
 
 Bu beceri; veritabanı sorgularını hızlandırmak, önbellekleme kurguları kurmak, önyüz paket boyutunu (bundle size) küçültmek ve bellek kaçaklarını teşhis etmek amacıyla oluşturulmuştur.
 

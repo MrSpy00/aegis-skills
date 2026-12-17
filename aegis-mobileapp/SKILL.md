@@ -1,8 +1,8 @@
 ---
 name: aegis-mobileapp
-description: "Aegis Mobile App Engineering Guide. Covers iOS native (SwiftUI/UIKit), Android native (Compose/XML), cross-platform architectures (Expo, React Native, Flutter), state management, native bridges, and mobile UI verification."
+description: "aegis Mobile App Engineering Guide. Covers iOS native (SwiftUI/UIKit), Android native (Compose/XML), cross-platform architectures (Expo, React Native, Flutter), state management, native bridges, and mobile UI verification."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "mobile"
   - "ios"
@@ -12,7 +12,7 @@ triggers:
   - "expo"
 ---
 
-# 📱 Aegis Mobile App Engineering Kılavuzu (v2.0)
+# 📱 aegis Mobile App Engineering Kılavuzu (v2.0)
 
 Bu beceri; iOS ve Android yerel (native) geliştirme, cross-platform (React Native/Expo, Flutter) uygulamaları, mobil güvenlik ve yerel cihaz entegrasyonu için oluşturulmuştur.
 

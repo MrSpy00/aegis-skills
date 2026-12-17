@@ -1,8 +1,8 @@
 ---
 name: aegis-saas
-description: "Aegis SaaS Product Engineering Guide. Focuses on subscription billing (Stripe, PayPal), customer onboarding, conversion rate optimization (CRO), analytics event tracking, and core business metrics (MRR, LTV, CAC, Churn)."
+description: "aegis SaaS Product Engineering Guide. Focuses on subscription billing (Stripe, PayPal), customer onboarding, conversion rate optimization (CRO), analytics event tracking, and core business metrics (MRR, LTV, CAC, Churn)."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "saas"
   - "billing"
@@ -14,7 +14,7 @@ triggers:
   - "analytics"
 ---
 
-# 💳 Aegis SaaS Product Engineering Kılavuzu (v2.0)
+# 💳 aegis SaaS Product Engineering Kılavuzu (v2.0)
 
 Bu beceri; abonelik sistemleri, Stripe entegrasyonu, kullanıcı onboarding süreçleri, dönüşüm oranı optimizasyonu (CRO) ve SaaS metriklerinin takibi için oluşturulmuştur.
 

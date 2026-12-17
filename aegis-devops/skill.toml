@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-devops"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "CI/CD, infrastructure, and observability: pipelines, containers, Kubernetes, GitOps, IaC, tracing, FinOps."
 category = "ops"
 enabled = true

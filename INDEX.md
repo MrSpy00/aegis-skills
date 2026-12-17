@@ -80,7 +80,7 @@ loader (`aegis skill list` / `aegis skill run <name>`). Schema:
 # skill.toml — machine-readable manifest for aegisCode skill loader.
 name = "aegis-backend"          # unique identifier, matches directory
 version = "2.0.0"               # semver
-author = "aegisCode"
+author = "aegis"
 description = "short one-line summary"
 category = "engineering"        # orchestration|engineering|quality|ops|design|mobile
 enabled = true                  # can be toggled at runtime

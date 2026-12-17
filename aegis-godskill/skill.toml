@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-godskill"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "One-agent army orchestrator; routes skills, coordinates DAG pipelines, manages token budget, enforces quality gates."
 category = "orchestration"
 enabled = true

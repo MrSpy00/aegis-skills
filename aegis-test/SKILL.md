@@ -1,8 +1,8 @@
 ---
 name: aegis-test
-description: "Aegis Quality Assurance & Test-Driven Development Guide. Focuses on TDD cycles (Red-Green-Refactor), unit test generation, Playwright integration, visual diff verification, and load testing (k6)."
+description: "aegis Quality Assurance & Test-Driven Development Guide. Focuses on TDD cycles (Red-Green-Refactor), unit test generation, Playwright integration, visual diff verification, and load testing (k6)."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "test"
   - "tdd"
@@ -14,7 +14,7 @@ triggers:
   - "assertion"
 ---
 
-# 🧪 Aegis Quality Assurance & TDD Kılavuzu (v2.0)
+# 🧪 aegis Quality Assurance & TDD Kılavuzu (v2.0)
 
 Bu beceri; Test Güdümlü Geliştirme (TDD) metodolojisini uygulamak, güvenilir birim (unit) testleri yazmak, Playwright ile uçtan uca (E2E) tarayıcı otomasyonu ve görsel regresyon testleri kurgulamak amacıyla oluşturulmuştur.
 

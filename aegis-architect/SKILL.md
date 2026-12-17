@@ -1,8 +1,8 @@
 ---
 name: aegis-architect
-description: "Aegis System Architecture & Design Guide. Focuses on Domain-Driven Design (DDD), C4 Container mapping, microservices coordination, event-driven architectures, monorepo engineering (Turborepo/Nx), and Terraform IaC."
+description: "aegis System Architecture & Design Guide. Focuses on Domain-Driven Design (DDD), C4 Container mapping, microservices coordination, event-driven architectures, monorepo engineering (Turborepo/Nx), and Terraform IaC."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "architecture"
   - "system design"
@@ -14,7 +14,7 @@ triggers:
   - "event driven"
 ---
 
-# 📐 Aegis System Architecture & Design Kılavuzu (v2.0)
+# 📐 aegis System Architecture & Design Kılavuzu (v2.0)
 
 Bu beceri; karmaşık, ölçeklenebilir, hata toleransı yüksek (high availability) ve bakımı kolay dağıtık sistem mimarileri tasarlamak ve yapılandırmak amacıyla oluşturulmuştur.
 

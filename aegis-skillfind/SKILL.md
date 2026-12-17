@@ -1,17 +1,17 @@
 ---
 name: aegis-skillfind
-description: "Aegis Project Skill Discovery Guide. Scans project structure (package.json, imports, folders) to automatically discover and recommend relevant Aegis skills for the current workspace."
+description: "aegis Project Skill Discovery Guide. Scans project structure (package.json, imports, folders) to automatically discover and recommend relevant aegis skills for the current workspace."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "skillfind"
   - "discover-skills"
   - "detect-tech"
 ---
 
-# 🔍 Aegis Project Skill Discovery Kılavuzu (v2.0)
+# 🔍 aegis Project Skill Discovery Kılavuzu (v2.0)
 
-Bu beceri; proje dizinindeki dosyaları, bağımlılıkları ve teknoloji yığınını tarayarak projenin hangi alanlarda uzmanlık gerektirdiğini otomatik tespit etmek ve ilgili Aegis becerilerini önermek/etkinleştirmek amacıyla oluşturulmuştur.
+Bu beceri; proje dizinindeki dosyaları, bağımlılıkları ve teknoloji yığınını tarayarak projenin hangi alanlarda uzmanlık gerektirdiğini otomatik tespit etmek ve ilgili aegis becerilerini önermek/etkinleştirmek amacıyla oluşturulmuştur.
 
 ---
 

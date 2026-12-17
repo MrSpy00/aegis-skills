@@ -2,7 +2,7 @@
 name: aegis-cybersec
 description: Master router for cybersecurity, offensive security, reverse engineering and CTF workflows. Use when the task involves pentesting, hacking, red teaming, vulnerability assessment, exploit development, malware analysis, reverse engineering, CTF, OSINT, threat modeling, forensics, mobile/APK testing, network or cloud security, or when the right security skill, MCP server or CLI tool needs to be selected.
 version: 1.0.0
-author: aegisCode
+author: aegis
 ---
 
 # aegis-cybersec — Security Router

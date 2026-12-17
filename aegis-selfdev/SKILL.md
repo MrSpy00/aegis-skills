@@ -2,7 +2,7 @@
 name: aegis-selfdev
 description: "Self-Development Mode — aegis evolves its own source code with controlled evolution cycle, rollback, and pattern learning"
 version: 2.0.0
-author: aegisCode
+author: aegis
 category: self-development
 triggers:
   - selfdev

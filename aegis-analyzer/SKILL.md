@@ -1,8 +1,8 @@
 ---
 name: aegis-analyzer
-description: "Aegis Code Diagnostics & Security Audit Guide. Integrates security scans (OWASP, vulnerabilities), code-smell auditing, static analysis, log tracing, and incident diagnostics."
+description: "aegis Code Diagnostics & Security Audit Guide. Integrates security scans (OWASP, vulnerabilities), code-smell auditing, static analysis, log tracing, and incident diagnostics."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "analyze"
   - "audit"
@@ -14,7 +14,7 @@ triggers:
   - "static analysis"
 ---
 
-# 🛡️ Aegis Code Diagnostics & Security Audit Kılavuzu (v2.0)
+# 🛡️ aegis Code Diagnostics & Security Audit Kılavuzu (v2.0)
 
 Bu beceri; kod tabanındaki güvenlik açıklarını, mantıksal hataları, uyumluluk sorunlarını ve yapısal zayıflıkları derinlemesine analiz etmek, OWASP Top 10 standartlarına uyum sağlamak ve olay yönetimini (incident response) işletmek için oluşturulmuştur.
 

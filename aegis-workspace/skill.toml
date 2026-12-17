@@ -1,6 +1,6 @@
 name = "aegis-workspace"
 version = "1.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Multi-repository workspace management engine with parallel operations"
 category = "orchestration"
 enabled = true

@@ -1,8 +1,8 @@
 ---
 name: aegis-fullstackengineer
-description: "Aegis Full-Stack Engineering Guide. Integrates frontend styling/layout (aegis-tasarim) with backend processing (aegis-backend) for unified feature development, routing, state synchronization, and mock integration."
+description: "aegis Full-Stack Engineering Guide. Integrates frontend styling/layout (aegis-tasarim) with backend processing (aegis-backend) for unified feature development, routing, state synchronization, and mock integration."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "fullstack"
   - "frontend-backend"
@@ -11,7 +11,7 @@ triggers:
   - "state-sync"
 ---
 
-# 🔗 Aegis Full-Stack Engineering Kılavuzu (v2.0)
+# 🔗 aegis Full-Stack Engineering Kılavuzu (v2.0)
 
 Bu beceri; ön yüz (frontend) ile arka yüzü (backend) pürüzsüz bir şekilde birleştirmek, durum senkronizasyonunu (state sync) yönetmek, uçtan uca tip güvenliği sağlamak ve entegrasyon testleri kurgulamak amacıyla oluşturulmuştur.
 

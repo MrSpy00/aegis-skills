@@ -1,8 +1,8 @@
 ---
 name: aegis-devops
-description: "Aegis CI/CD, Infrastructure, and Observability Guide. Provides comprehensive patterns for pipeline design, multi-stage containerization, Kubernetes configurations, GitOps orchestration, Infrastructure as Code, structured logging, distributed tracing, and FinOps budgeting."
+description: "aegis CI/CD, Infrastructure, and Observability Guide. Provides comprehensive patterns for pipeline design, multi-stage containerization, Kubernetes configurations, GitOps orchestration, Infrastructure as Code, structured logging, distributed tracing, and FinOps budgeting."
 version: 2.0.0
-author: aegisCode
+author: aegis
 triggers:
   - "devops"
   - "ci"
@@ -18,7 +18,7 @@ triggers:
   - "prometheus"
 ---
 
-# 🚀 Aegis CI/CD, Infrastructure & Observability Kılavuzu (v2.0)
+# 🚀 aegis CI/CD, Infrastructure & Observability Kılavuzu (v2.0)
 
 Bu beceri; altyapıyı kod olarak yönetmek (IaC), güvenli ve hızlı CI/CD süreçleri tasarlamak, mikroservisleri konteynerleştirmek, orkestre etmek ve üretim ortamında tam gözlemlenebilirlik (observability) sağlamak amacıyla oluşturulmuştur.
 

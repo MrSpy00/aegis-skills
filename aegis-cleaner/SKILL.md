@@ -1,8 +1,8 @@
 ---
 name: aegis-cleaner
-description: "Aegis Code Refactoring & Tech Debt Mitigation Guide. Handles code smells, formatting standards, functional programming transformations (fp-ts pattern), dead code pruning, dependency audits, and codebase modernization."
+description: "aegis Code Refactoring & Tech Debt Mitigation Guide. Handles code smells, formatting standards, functional programming transformations (fp-ts pattern), dead code pruning, dependency audits, and codebase modernization."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "clean"
   - "refactor"
@@ -13,7 +13,7 @@ triggers:
   - "prune"
 ---
 
-# 🧹 Aegis Code Refactoring & Cleanup Kılavuzu (v2.0)
+# 🧹 aegis Code Refactoring & Cleanup Kılavuzu (v2.0)
 
 Bu beceri; spagetti kodları temizlemek, teknik borçları (tech debt) azaltmak, kod okunabilirliğini artırmak ve fonksiyonel programlama (FP) standartlarını uygulamak amacıyla oluşturulmuştur.
 

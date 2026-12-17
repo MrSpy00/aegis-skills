@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-agent"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Multi-agent orchestration, parallel subagent dispatching, memory architectures, browser automation via CDP."
 category = "orchestration"
 enabled = true

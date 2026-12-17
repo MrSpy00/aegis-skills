@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-architect"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "System architecture and design: DDD, C4 container mapping, microservices, event-driven, monorepo, Terraform IaC."
 category = "engineering"
 enabled = true

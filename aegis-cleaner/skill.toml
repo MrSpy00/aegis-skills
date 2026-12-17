@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-cleaner"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Code refactoring and tech debt mitigation: code smells, fp-ts transforms, dead code pruning, dependency audit."
 category = "quality"
 enabled = true

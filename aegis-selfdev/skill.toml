@@ -1,6 +1,6 @@
 name = "aegis-selfdev"
 version = "1.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Self-Development Mode — aegis evolves its own source code with controlled evolution cycle"
 category = "self-development"
 enabled = true

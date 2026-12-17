@@ -1,8 +1,8 @@
 ---
 name: aegis-database
-description: "Aegis Database Engineering & Design Guide. Focuses on relational schema modeling (PostgreSQL, MySQL), indexing configurations, SQL migrations, connection pooling tuning, and NoSQL patterns."
+description: "aegis Database Engineering & Design Guide. Focuses on relational schema modeling (PostgreSQL, MySQL), indexing configurations, SQL migrations, connection pooling tuning, and NoSQL patterns."
 version: 2.0.0
-author: aegisCode
+author: aegis
 triggers:
   - "database"
   - "schema"
@@ -14,7 +14,7 @@ triggers:
   - "indexing"
 ---
 
-# 🗄️ Aegis Database Engineering & Design Kılavuzu (v2.0)
+# 🗄️ aegis Database Engineering & Design Kılavuzu (v2.0)
 
 Bu beceri; yüksek performanslı, veri bütünlüğünü en üst düzeyde koruyan, ölçeklenebilir veritabanı şemaları, gelişmiş indeksleme stratejileri ve kesintisiz göç (migration) süreçleri tasarlamak amacıyla oluşturulmuştur.
 

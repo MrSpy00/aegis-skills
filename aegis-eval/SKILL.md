@@ -2,7 +2,7 @@
 name: aegis-eval
 description: "SWE-bench and LiveCodeBench evaluation harness for AI coding agents with pass@k scoring, ScoreCard reports, and model comparison"
 version: 2.0.0
-author: aegisCode
+author: aegis
 category: quality
 triggers:
   - eval

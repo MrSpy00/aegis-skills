@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-backend"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Premium backend engineering: REST/GraphQL/gRPC/tRPC, auth, rate-limiting, fp error handling, middleware."
 category = "engineering"
 enabled = true

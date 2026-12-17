@@ -1,6 +1,6 @@
 name = "aegis-eval"
 version = "1.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "SWE-bench and LiveCodeBench evaluation harness for AI coding agents"
 category = "quality"
 enabled = true

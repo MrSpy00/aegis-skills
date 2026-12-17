@@ -2,7 +2,7 @@
 name: aegis-arduino
 description: Portable entrypoint for Arduino and embedded firmware work - AVR, ESP32/ESP32-S3/C3/C6, ESP8266, RP2040, STM32, Teensy - through PlatformIO, Arduino CLI, Arduino IDE, ESP-IDF or vendor toolchains. Use when a task involves sketches, boards, pins, wiring, power, sensors, buses (I2C/SPI/UART), flash or partition layout, upload and boot failures, serial debugging, coredumps and panics, heap/PSRAM/DMA limits, BLE/WiFi/radio modules, OTA, or shipping firmware.
 version: 1.1.0
-author: aegisCode
+author: aegis
 metadata: {triggers: "arduino, esp32, esp32-s3, esp32c3, esp8266, avr, atmega, rp2040, stm32, teensy, platformio, pio, arduino-cli, arduino ide, sketch, ino, fqbn, esptool, flash, partition, ota, bootloader, baud, serial monitor, i2c, spi, uart, gpio, pinout, psram, dma, heap, nimble, ble, wifi, nrf24, cc1101, pn532, firmware, gömülü, mikrodenetleyici, kart, pano, lehim, kablolama"}
 ---
 

@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-test"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Quality assurance and TDD: Red-Green-Refactor, unit tests, Playwright E2E, visual diff, k6 load testing."
 category = "quality"
 enabled = true

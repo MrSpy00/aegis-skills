@@ -1,6 +1,6 @@
 name = "aegis-gamedev"
 version = "1.0.0"
-author = "aegisSoft / MrSpy"
+author = "aegis"
 description = "Master game-development router: engine fingerprinting, skill routing, runtime toolchain discovery, asset pipelines, design/anti-slop gates and shipping checks for every engine on this machine."
 category = "game-development"
 enabled = true

@@ -2,7 +2,7 @@
 name: aegis-godskill
 description: "The Ultimate Meta-Skill and One-Agent Army Orchestrator. Dynamically scans projects, discovers and routes specialized skills, coordinates multi-agent DAG pipelines, integrates MCP servers, manages token-context engineering, and enforces strict quality gates with self-healing recovery loops."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "godskill"
   - "orchestrate"
@@ -12,9 +12,9 @@ triggers:
   - "multi-agent"
 ---
 
-# 👑 Aegis GodSkill: The One-Agent Army Orchestrator (Meta-Orchestrator v2.0)
+# 👑 aegis GodSkill: The One-Agent Army Orchestrator (Meta-Orchestrator v2.0)
 
-Aegis GodSkill is the ultimate meta-skill designed to handle end-to-end software development lifecycle (SDLC) autonomy. It operates as a master coordinator that determines project context, dynamically coordinates specialized sub-skills, dispatches parallel subagents, manages cognitive token load, and guarantees production-grade reliability via automated feedback loops.
+aegis GodSkill is the ultimate meta-skill designed to handle end-to-end software development lifecycle (SDLC) autonomy. It operates as a master coordinator that determines project context, dynamically coordinates specialized sub-skills, dispatches parallel subagents, manages cognitive token load, and guarantees production-grade reliability via automated feedback loops.
 
 ---
 
@@ -59,7 +59,7 @@ graph TD
 
 ## 🗺️ Intelligent Skill Routing Table
 
-Once the workspace domain is detected, the GodSkill routes specific sub-tasks to the specialized Aegis skills.
+Once the workspace domain is detected, the GodSkill routes specific sub-tasks to the specialized aegis skills.
 
 | Domain & Task | Targeted Skill | Trigger Command |
 |---|---|---|
@@ -146,7 +146,7 @@ To prevent context bloat and token exhaustion, the GodSkill enforces progressive
 
 ## 🚧 Enforcing Quality Gates
 
-No implementation is considered complete without passing through the four Aegis Quality Gates.
+No implementation is considered complete without passing through the four aegis Quality Gates.
 
 ```
                   QUALITY GATE PIPELINE
@@ -172,7 +172,7 @@ No implementation is considered complete without passing through the four Aegis 
 
 ## 🌐 Genişletilmiş Yönlendirme — Ekosistem Yetenekleri
 
-Ek Aegis uzmanlık becerilerini görev tipine göre yönlendirin:
+Ek aegis uzmanlık becerilerini görev tipine göre yönlendirin:
 
 | Görev | Beceri |
 |---|---|

@@ -1,8 +1,8 @@
 ---
 name: aegis-backend
-description: "Aegis Premium Backend Engineering Guide. Covers scalable API design (REST, GraphQL, gRPC, tRPC), async workflows, dependency injection, strict typed error handling (Either/TaskEither), security, rate-limiting, and middleware patterns."
+description: "aegis Premium Backend Engineering Guide. Covers scalable API design (REST, GraphQL, gRPC, tRPC), async workflows, dependency injection, strict typed error handling (Either/TaskEither), security, rate-limiting, and middleware patterns."
 version: 2.0.0
-author: aegisCode
+author: aegis
 triggers:
   - "backend"
   - "api"
@@ -16,7 +16,7 @@ triggers:
   - "trpc"
 ---
 
-# ⚙️ Aegis Premium Backend Engineering Kılavuzu (v2.0)
+# ⚙️ aegis Premium Backend Engineering Kılavuzu (v2.0)
 
 Bu beceri; yüksek ölçeklenebilirlik, üstün performans ve dayanıklılık sunan üretime hazır arka uç (backend) mimarileri tasarlamak ve yazmak için oluşturulmuştur.
 

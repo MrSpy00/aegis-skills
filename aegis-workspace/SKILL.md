@@ -2,7 +2,7 @@
 name: aegis-workspace
 description: "Multi-repository workspace management engine with parallel operations, cross-repo grep, batch git commands, and TOML config"
 version: 2.0.0
-author: aegisCode
+author: aegis
 category: orchestration
 triggers:
   - workspace

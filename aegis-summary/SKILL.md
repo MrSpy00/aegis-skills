@@ -1,8 +1,8 @@
 ---
 name: aegis-summary
-description: "Aegis System Documentation & Summary Guide. Automates README orchestration, API documentation, design documents, release notes, commit rules, and Mermaid architectural diagrams."
+description: "aegis System Documentation & Summary Guide. Automates README orchestration, API documentation, design documents, release notes, commit rules, and Mermaid architectural diagrams."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "summary"
   - "documentation"
@@ -12,7 +12,7 @@ triggers:
   - "adr"
 ---
 
-# 📝 Aegis System Documentation & Summary Kılavuzu (v2.0)
+# 📝 aegis System Documentation & Summary Kılavuzu (v2.0)
 
 Bu beceri; proje dokümantasyonunu (README, DESIGN.md), mimari karar kayıtlarını (ADR), sürüm günlüklerini (Changelog) otomatikleştirmek ve Mermaid mimari şemaları üretmek amacıyla oluşturulmuştur.
 

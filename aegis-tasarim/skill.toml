@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-tasarim"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Premium frontend design and UI engineering: visual identity, UI/UX refinement, motion principles, high-craft UI iteration."
 category = "design"
 enabled = true

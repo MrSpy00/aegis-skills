@@ -2,7 +2,7 @@
 name: aegis-provider
 description: "Provider model discovery, cost analysis, benchmarking for 40+ LLM providers with dynamic routing, caching, and fallback chains"
 version: 2.0.0
-author: aegisCode
+author: aegis
 category: operations
 triggers:
   - provider

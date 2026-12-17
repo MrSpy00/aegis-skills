@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-database"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "Database engineering: PostgreSQL/MySQL schema modeling, indexing, migrations, connection pooling, NoSQL patterns."
 category = "engineering"
 enabled = true

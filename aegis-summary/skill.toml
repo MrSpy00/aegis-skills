@@ -1,7 +1,7 @@
 # skill.toml — aegisCode skill loader manifest.
 name = "aegis-summary"
 version = "3.0.0"
-author = "aegisCode"
+author = "aegis"
 description = "System documentation and summary: README orchestration, API docs, design docs, release notes, Mermaid diagrams."
 category = "design"
 enabled = true

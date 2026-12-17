@@ -1,7 +1,7 @@
 # skill.toml - aegisCode skill loader manifest.
 name = "aegis-vmware"
 version = "1.1.0"
-author = "aegisCode"
+author = "aegis"
 description = "VMware Workstation Pro control plane: MCP servers, vmrest, guest operations, unattended provisioning (including CachyOS TUI), portable VM_ROOT/ISO_LIBRARY setup, diagnostics, and fleet-safe client integration."
 category = "ops"
 enabled = true

@@ -1,8 +1,8 @@
 ---
 name: aegis-all
-description: "Aegis Master Orchestration Skill. Triggers on any coding, design, optimization, review, or architecture task to apply the complete unified suite of Aegis development rules."
+description: "aegis Master Orchestration Skill. Triggers on any coding, design, optimization, review, or architecture task to apply the complete unified suite of aegis development rules."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "aegis"
   - "aegis-all"
@@ -13,15 +13,15 @@ triggers:
   - "system"
 ---
 
-# 👑 Aegis Master Orchestration Kılavuzu (v2.0)
+# 👑 aegis Master Orchestration Kılavuzu (v2.0)
 
-Bu beceri; sistemdeki tüm özel Aegis becerilerinin (tasarım, arka uç, veritabanı, test, optimizasyon, mobil, mimari, devops) kurallarını, ilkelerini ve standartlarını tek bir çatı altında toplayan ve koordine eden **Master Orchestrator** becerisidir.
+Bu beceri; sistemdeki tüm özel aegis becerilerinin (tasarım, arka uç, veritabanı, test, optimizasyon, mobil, mimari, devops) kurallarını, ilkelerini ve standartlarını tek bir çatı altında toplayan ve koordine eden **Master Orchestrator** becerisidir.
 
 ---
 
-## 🛠️ Aegis Becerileri ve Görev Dağılımı (Sub-Skill Index)
+## 🛠️ aegis Becerileri ve Görev Dağılımı (Sub-Skill Index)
 
-Herhangi bir geliştirme, analiz veya optimizasyon görevinde, görevin kapsamına göre ilgili alt Aegis becerisini devreye alın veya onun kurallarını rehber edinin:
+Herhangi bir geliştirme, analiz veya optimizasyon görevinde, görevin kapsamına göre ilgili alt aegis becerisini devreye alın veya onun kurallarını rehber edinin:
 
 ```mermaid
 graph TD
@@ -47,7 +47,7 @@ graph TD
 
 ## 📐 Master İşleyiş Yönergesi (Orchestration Workflow)
 
-1. **Aegis-GodSkill Tercihi**: Çok büyük, belirsiz ve otonom görevlerde, öncelikle `aegis-godskill` kurallarını ve yönlendirmelerini esas alın.
+1. **aegis-GodSkill Tercihi**: Çok büyük, belirsiz ve otonom görevlerde, öncelikle `aegis-godskill` kurallarını ve yönlendirmelerini esas alın.
 2. **Kesişen Kuralları Birleştirin**: İlgili alt becerilerin standartlarını (Örn: `aegis-tasarim` ve `aegis-database`) aynı anda uygulayarak uyumsuzlukları önleyin.
 3. **Kaliteyi Denetleyin**: Değişiklikleri tamamlamadan önce `aegis-reviewer` kurallarına göre bir öz denetim yapın.
 
@@ -91,9 +91,9 @@ aegisCode uses a unified token tracking system:
 | ACP `aegis/apply` returns fake success | Now applies real unified diffs to files |
 | Dead code annotations (37 → cleaned) | Removed unnecessary `#[allow(dead_code)]` annotations |
 
-## 🧩 Genişletilmiş Aegis Ailesi ve Güncel Ekosistem
+## 🧩 Genişletilmiş aegis Ailesi ve Güncel Ekosistem
 
-Aegis ekosistemindeki 29 beceri şu gruplara ayrılır:
+aegis ekosistemindeki 29 beceri şu gruplara ayrılır:
 
 - **Çekirdek yönlendiriciler:** `aegis-all`, `aegis-godskill`, `aegis-skillfind`
 - **Mühendislik:** `aegis-architect`, `aegis-backend`, `aegis-database`, `aegis-devops`, `aegis-fullstackengineer`, `aegis-mobileapp`, `aegis-optimizer`, `aegis-cleaner`, `aegis-test`, `aegis-reviewer`, `aegis-summary`

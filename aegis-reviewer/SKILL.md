@@ -1,8 +1,8 @@
 ---
 name: aegis-reviewer
-description: "Aegis Code Review Excellence Guide. Governs code review workflows, PR quality gates, performance/security check reviews, code style compliance, and structured feedback comments."
+description: "aegis Code Review Excellence Guide. Governs code review workflows, PR quality gates, performance/security check reviews, code style compliance, and structured feedback comments."
 version: 2.1.0
-author: aegisCode
+author: aegis
 triggers:
   - "reviewer"
   - "code-review"
@@ -11,7 +11,7 @@ triggers:
   - "feedback"
 ---
 
-# 🔍 Aegis Code Review Excellence Kılavuzu (v2.0)
+# 🔍 aegis Code Review Excellence Kılavuzu (v2.0)
 
 Bu beceri; kod kalitesini, güvenliğini ve mimari standartları korumak için çekme isteklerinde (Pull Request - PR) İnceleme süreçleri işletmek, geri bildirim kalitesini artırmak ve onay standartlarını belirlemek amacıyla oluşturulmuştur.
 
