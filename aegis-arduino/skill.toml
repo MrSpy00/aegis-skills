@@ -1,0 +1,21 @@
+# skill.toml - aegisCode skill loader manifest.
+name = "aegis-arduino"
+version = "1.1.0"
+author = "aegisCode"
+description = "Master entrypoint for Arduino and embedded firmware work: toolchain discovery, board/pin/power rules, build-flash-OTA recovery, runtime evidence (serial, panics, coredumps, heap, soak), BLE/WiFi/sub-GHz modules, and the measured field lessons that prevent fake success."
+category = "embedded"
+enabled = true
+triggers = [
+  "arduino", "esp32", "esp32-s3", "esp32c3", "esp32c6", "esp8266", "avr", "atmega", "rp2040",
+  "stm32", "teensy", "platformio", "pio", "arduino-cli", "arduino ide", "sketch", "ino", "fqbn",
+  "esptool", "flash", "partition", "ota", "bootloader", "baud", "serial monitor", "i2c", "spi",
+  "uart", "gpio", "pinout", "psram", "dma", "heap", "nimble", "ble", "wifi", "nrf24", "cc1101",
+  "pn532", "firmware", "gömülü", "gömülü yazılım", "mikrodenetleyici", "kart", "pano", "kablolama",
+  "lehim", "yükleme", "derleme", "seri port", "bağlantı hatası", "çökme", "panic"
+]
+composes_with = [
+  "aegis-installer", "aegis-reviewer", "aegis-analyzer", "aegis-summary",
+  "arduino-workflow-router", "arduino-code-generator", "arduino-project-builder",
+  "arduino-serial-monitor", "arduino-embedded-project-review", "arduino-cli-skill",
+  "hardware-security", "firmware-pentest", "radio-sdr", "wifi-wireless", "protocol-reverse"
+]

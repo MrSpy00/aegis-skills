@@ -1,0 +1,63 @@
+name = "aegis-gamedev"
+version = "1.0.0"
+author = "aegisSoft / MrSpy"
+description = "Master game-development router: engine fingerprinting, skill routing, runtime toolchain discovery, asset pipelines, design/anti-slop gates and shipping checks for every engine on this machine."
+category = "game-development"
+enabled = true
+
+triggers = [
+  "game", "game dev", "gamedev", "game development", "oyun", "oyun geliştirme",
+  "game design", "game designer", "oyun tasarımı", "level design", "level",
+  "prototype", "prototip", "playtest", "oynanış", "gameplay", "fun", "balance", "balancing",
+  "godot", "gdscript", "gdextension", "unity", "unity3d", "unreal", "unreal engine", "ue5",
+  "blueprint", "threejs", "three.js", "phaser", "pixijs", "webgl game", "browser game",
+  "roblox", "defold", "love2d", "pygame", "ebitengine", "bevy", "ecs",
+  "player controller", "character controller", "movement", "platformer", "roguelike",
+  "rpg", "fps", "shooter", "tower defense", "card game", "deckbuilder", "visual novel",
+  "survival", "crafting", "puzzle", "enemy ai", "boss", "düşman", "behavior tree",
+  "pathfinding", "navmesh", "steering", "perception",
+  "hud", "menu", "ui", "game ui", "inventory", "shop", "dialogue", "quest",
+  "shader", "particle", "vfx", "niagara", "material", "render", "lighting", "post-process",
+  "physics", "collision", "raycast", "ragdoll", "animation", "rig", "rigging", "skinning",
+  "sprite", "pixel art", "tileset", "atlas", "3d model", "blender", "aseprite", "glb", "fbx",
+  "audio", "sfx", "music", "sound", "voiceover", "tts",
+  "save", "save system", "multiplayer", "netcode", "input", "controller", "gamepad",
+  "performance", "fps drop", "stutter", "optimize", "profiling", "draw calls",
+  "export", "build", "android build", "apk", "aab", "steam", "itch", "publish", "store",
+  "trailer", "game trailer", "store art", "screenshot", "playtest build",
+  "gdd", "game doc", "prototype fast", "game jam", "jam"
+]
+
+composes_with = [
+  "router",
+  "godot-gdscript", "godot-csharp", "godot-nodes-scenes", "godot-signals-groups",
+  "godot-2d-movement", "godot-3d-essentials", "godot-tilemap", "godot-physics",
+  "godot-ui-control", "godot-animation", "godot-shaders", "godot-resources", "godot-audio",
+  "godot-multiplayer", "godot-export", "godot-gdscript-headless-testing", "godot-4-migration",
+  "unity-csharp-scripting", "unity-input-system", "unity-physics", "unity-animation",
+  "unity-scriptableobjects", "unity-ui", "unity-tilemap-2d", "unity-navmesh",
+  "unity-build-pipeline", "unity-build-size", "unity-ecs-patterns", "unity-mcp",
+  "unreal-cpp-gameplay", "unreal-blueprints", "unreal-enhanced-input", "unreal-behavior-trees",
+  "unreal-niagara", "unreal-packaging", "unreal-gas", "unreal-mcp", "unreal-best-practices",
+  "threejs-scene-setup", "threejs-gltf-loading", "threejs-materials-lighting",
+  "threejs-interaction", "threejs-skills", "phaser-core", "phaser-arcade-physics",
+  "pixijs-rendering", "roblox-luau", "roblox-studio-workflow", "roblox-ui",
+  "roblox-networking", "roblox-physics", "roblox-characters", "roblox-datastores",
+  "roblox-simulator-economy", "defold-core", "love2d-core", "pygame-core",
+  "ebitengine-game", "bevy-ecs",
+  "game-ai", "ai-behavior-trees-utility-ai", "procedural-gen", "dialogue-systems",
+  "save-systems", "audio-design", "shader-programming", "physics-tuning", "level-design",
+  "input-systems", "game-feel", "camera-systems", "game-ui-ux", "performance-optimization",
+  "platformer", "roguelike", "rpg", "fps-shooter", "tower-defense", "card-game",
+  "visual-novel", "survival-crafting", "puzzle",
+  "prototype-fast", "game-jam", "game-docs", "steam-publish", "itch-publish",
+  "create-game-assets", "aseprite-cli-pixel-art", "pixel-art-studio",
+  "blender-core", "blender-hardsurface-modeling", "blender-character-rigging",
+  "blender-animation", "blender-export-pipelines", "blender-game-optimization",
+  "blender-asset-qa", "blender-pbr-materials", "blender-lighting-lookdev",
+  "anti-slop-design", "anti-ui-slop", "baseline-ui", "design-taste-frontend",
+  "frontend-design", "ui-ux-pro-max", "ui-skills", "emil-design-eng",
+  "make-interfaces-feel-better", "high-end-visual-design", "minimalist-ui",
+  "web-design-guidelines", "design-system", "fixing-motion-performance",
+  "game-performance-optimization", "systematic-debugging", "verification-before-completion"
+]

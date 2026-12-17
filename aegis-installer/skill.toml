@@ -1,0 +1,10 @@
+# skill.toml - aegisCode skill loader manifest.
+name = "aegis-installer"
+version = "1.1.0"
+author = "aegisCode"
+description = "Fleet-wide installer for MCP servers, skills and CLI tools across every installed AI client, with verification and rollback."
+category = "ops"
+enabled = true
+triggers = ["install", "kur", "kurmak", "setup", "add mcp", "mcp ekle", "add skill", "skill ekle", "fleet", "tum istemciler", "all clients", "repair", "onar", "verify", "dogrula", "audit", "denetle", "kopyala", "toplu kurulum"]
+composes_with = ["aegis-devops", "aegis-agent", "aegis-skillfind", "aegis-godskill"]
+references = ["references/audit.md"]

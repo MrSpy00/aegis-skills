@@ -1,7 +1,7 @@
 ---
 name: aegis-cleaner
 description: "Aegis Code Refactoring & Tech Debt Mitigation Guide. Handles code smells, formatting standards, functional programming transformations (fp-ts pattern), dead code pruning, dependency audits, and codebase modernization."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "clean"
@@ -80,3 +80,15 @@ const getActiveUsersAverageScore = (users: User[]): number => {
 - **Kullanılmayan Kod**: Kullanılmayan import, dosya, sınıf ve değişkenleri temizleyin.
 - **Bağımlılık Analizi**: `npm prune` ve `depcheck` kullanarak projedeki ölü paketleri kaldırın.
 - **Güvenlik Yamaları**: `npm audit` komutuyla bağımlılıkları denetleyin ve açıkları yamalayın.
+
+## 🧹 Güncel Sadeleştirme Becerileri
+
+- **`simplify-codebase`**: Kanıta dayalı ölü kod, yinelenen durum, gereksiz katman ve aşırı mühendislik temizliği.
+- **`codebase-design`**: Derin modül arayüzleri, seam seçimi, test edilebilirlik.
+- **`improve-codebase-architecture`**: Mevcut yapıyı bozmadan kademeli iyileştirme.
+- **`code-review`**: Temizlik diff'ini Standart + Spec ekseninde doğrular.
+
+**Kural**: Sadeleştirme davranış değiştirmez; davranış değişikliği ayrı PR ve ayrı test gerektirir.
+
+---
+

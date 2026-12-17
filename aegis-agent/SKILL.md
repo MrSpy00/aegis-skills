@@ -1,7 +1,7 @@
 ---
 name: aegis-agent
 description: "Aegis AI Agent Orchestration & Systems Guide. Handles multi-agent workflows, parallel subagent dispatching, prompt tuning, long-term memory architectures, and browser automation via CDP."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "agent"
@@ -60,3 +60,18 @@ async function clickButtonWithFallback(page: any, primarySelector: string, fallb
   }
 }
 ```
+
+## 🕸️ Bilgi Grafiği Belleği (Understand / Graphify)
+
+- **`understand`**: Kod tabanını `.ua/knowledge-graph.json` dosyasına dönüştürür; dosya/fonksiyon/sınıf düğümleri, ilişkiler ve katman bilgisiyle gezilebilir dashboard üretir. Yeni bir kod tabanına girerken ilk adım.
+- **`graphify`**: tree-sitter ile yerel, deterministik kod grafiği üretir (LLM'siz). `graphify` CLI kuruluysa büyük repolarda bağlam maliyetini düşürür.
+- **Kural**: Uzun ömürlü bellek için serbest metin yerine grafik düğümleri + ADR/GLOSSARY kayıtları kullanın (`domain-modeling`).
+
+## 🗜️ Bağlam Sıkıştırma (Headroom)
+
+- **`headroom`**: JSON tool çıktısı, build log'ları, grep sonuçları ve uzun kaynak dosyaları bağlama koymadan önce sıkıştırır (proxy gerekmez, Python stdlib).
+- Alt ajanlara yalnızca görev spesifikasyonu + ilgili dosya diff'i verin; tam transcript göndermeyin.
+- Sıkıştırma sonrası orijinal dosya yollarını ve satır numaralarını koruyun; kanıt gerekiyorsa ham çıktıyı dosyaya yazıp özeti bağlama alın.
+
+---
+

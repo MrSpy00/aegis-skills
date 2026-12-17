@@ -1,7 +1,7 @@
 ---
 name: aegis-all
 description: "Aegis Master Orchestration Skill. Triggers on any coding, design, optimization, review, or architecture task to apply the complete unified suite of Aegis development rules."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "aegis"
@@ -90,3 +90,30 @@ aegisCode uses a unified token tracking system:
 | ReActExecutor hardcodes "shell" tool | Now looks up actual pending tool call from agent's last message |
 | ACP `aegis/apply` returns fake success | Now applies real unified diffs to files |
 | Dead code annotations (37 → cleaned) | Removed unnecessary `#[allow(dead_code)]` annotations |
+
+## 🧩 Genişletilmiş Aegis Ailesi ve Güncel Ekosistem
+
+Aegis ekosistemindeki 29 beceri şu gruplara ayrılır:
+
+- **Çekirdek yönlendiriciler:** `aegis-all`, `aegis-godskill`, `aegis-skillfind`
+- **Mühendislik:** `aegis-architect`, `aegis-backend`, `aegis-database`, `aegis-devops`, `aegis-fullstackengineer`, `aegis-mobileapp`, `aegis-optimizer`, `aegis-cleaner`, `aegis-test`, `aegis-reviewer`, `aegis-summary`
+- **Alan uzmanlığı:** `aegis-tasarim`, `aegis-gamedev`, `aegis-arduino`, `aegis-cybersec`, `aegis-vmware`, `aegis-saas`, `aegis-eval`, `aegis-provider`, `aegis-selfdev`, `aegis-workspace`
+- **Ajan / operasyon:** `aegis-agent`, `aegis-swarm`, `aegis-installer`, `aegisops-ai`
+- **Güvenlik:** `aegis-analyzer`
+
+### Önerilen Ekosistem Becerileri
+
+| İhtiyaç | Beceri |
+|---|---|
+| Kod tabanını anlama / bilgi grafiği | `understand`, `graphify` |
+| Bağlam/token sıkıştırma | `headroom` |
+| İki eksenli kod incelemesi | `code-review`, `karpathy-guidelines` |
+| Tasarım ve UI craft | `design-taste-frontend`, `oil-ui`, `interface-design`, `better-interface` |
+| Diyagram / mimari görselleştirme | `archify`, `diagram-design` |
+| Sunum / PPTX | `ppt-master` |
+| Pazarlama ve büyüme | `marketing-plan`, `cro`, `pricing`, `copywriting`, `analytics` |
+| Araştırma / son 30 gün | `research`, `last30days` |
+| Kariyer / iş arama | `career-ops` |
+
+---
+

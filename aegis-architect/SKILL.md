@@ -1,7 +1,7 @@
 ---
 name: aegis-architect
 description: "Aegis System Architecture & Design Guide. Focuses on Domain-Driven Design (DDD), C4 Container mapping, microservices coordination, event-driven architectures, monorepo engineering (Turborepo/Nx), and Terraform IaC."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "architecture"
@@ -102,3 +102,15 @@ graph TD
 - **Distributed Monolith**: Mikroservislerin birbirine sıkı sıkıya (tightly coupled) bağlanması, bir servisin çökmesinin tüm sistemi durdurması.
 - **Shared Database**: Birden fazla mikroservisin aynı veritabanı tablolarını doğrudan okuyup yazması (Servis sınırlarının ihlali).
 - **Anemic Domain Model**: Business logic'in aggregate'ler yerine servis sınıflarında (spagetti kod şeklinde) toplanması.
+
+## 🗺️ Güncel Mimari Görselleştirme ve Modelleme
+
+- **`archify`**: Repo kanıtına dayalı C4/sequence/ERD/lifecycle diyagramları; mimari delta ve refactor kapsamı analizi.
+- **`diagram-design`**: Sunum kalitesinde marka uyumlu mimari şemalar.
+- **`understand`**: Kod tabanını bilgi grafiğine çevirip bağımlılık ve katman ilişkilerini görselleştirir.
+- **`codebase-design`** ve **`domain-modeling`**: Derin modül arayüzleri, seam seçimi, GLOSSARY.md ve ADR disiplini.
+
+**Kural**: Diyagramı elle çizmeden önce `archify` ile repository'den doğrulanmış taslak çıkarın; ardından `domain-modeling` ile sınırları netleştirin.
+
+---
+

@@ -163,6 +163,32 @@ Premium UI referansı ve görsel ilham kaynakları:
 
 ---
 
+## 🧭 Güncel Tasarım Ekosistemi (Beceriler + MCP)
+
+Önerilen tasarım becerileri arasından göreve göre seçim:
+
+| Görev | Birincil beceri | Not |
+|---|---|---|
+| Anti-slop landing / kurumsal site, tam sayfa akışı | `design-taste-frontend` (Taste 2.5.1) | Sıfırdan sayfa, redesign, "AI gibi duruyor" |
+| Ürün UI, dashboard, ayarlar, veri arayüzü | `interface-design` + `oil-ui` | Uygulama içi ekranlar |
+| Görsel yön keşfi / 3 yön karşılaştırma | `oil-ui` | Yön belirsizse |
+| UI/UX denetimi (erişilebilirlik, layout, yazı, renk) | `better-interface` + `better-*` | Mevcut ekranı iyileştirme |
+| Animasyon kararı, gesture, geçiş | `animate`, `gestures`, `choreograph` | Hareket tasarımı |
+| Animasyon denetimi / performans | `review-animations`, `animation-performance` | Jank, gereksiz animasyon |
+| Marka token'ları, canlı siteden çıkarma | `dembrandt`, `extract-design` (+ MCP) | Renk/tipografi/spacing token üretimi |
+| Tasarım sistemi tutarlılığı | `dembrandt` paketi (45 beceri) | Bileşen ailesi, durum renkleri, ölçek |
+| Mimari / akış diyagramı | `archify`, `diagram-design` | Sistem, sequence, ERD, lifecycle |
+| İkon | `better-icons`, `svgrepo`, `omakase-icons`, `iconify` | Gerçek ikon adını doğrula, uydurma |
+| Font keşfi ve tipografi kararı | `font-lab`, `google-design` | Font çifti, ölçek, Material ikon/font |
+| Lottie animasyon varlığı | `lottiefiles` | Hazır animasyon arama/indirme |
+| Derin UI denetimi ve polish | `impeccable` | Çok adımlı critique/audit/polish |
+
+**MCP notu:** `dembrandt` MCP bağlıysa `extract-design` ile canlı siteden token okur (Playwright Chromium gerekir). Mevcutsa `better-icons`, `svgrepo`, `omakase-icons`, `google-design`, `font-lab`, `lottiefiles` ve `unslop` MCP'lerinden de yararlanın.
+
+**Kural:** Önce projenin mevcut token'larını oku (`DESIGN.md`, CSS değişkenleri, Tailwind config). Yeni palet uydurma. Token yoksa `dembrandt`/`extract-design` ile çıkar, sonra `design-taste-frontend` veya `interface-design` ile uygula.
+
+---
+
 ## 🛠️ Custom Subcommands
 
 Bu beceri aşağıdaki alt-komutları destekler. Her komut çağrıldığında ilgili uzmanlık alanında çalıştırın:

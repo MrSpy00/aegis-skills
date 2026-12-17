@@ -1,7 +1,7 @@
 ---
 name: aegis-optimizer
 description: "Aegis Performance Optimization Guide. Focuses on database query tuning, index optimization, frontend bundle reduction, SSR/hydration performance, caching strategies, load testing (k6), memory leak diagnostics, and latency auditing."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "optimize"
@@ -62,3 +62,15 @@ Arayüzün hızlı ve kararlı olması için şu hedefleri gözetin:
 1. **LCP (Largest Contentful Paint)**: Sayfanın ana içeriğinin yüklenme süresi (< 2.5s). Görselleri `WebP`/`AVIF` formatlarında sunun ve responsive boyutlandırın.
 2. **FID (First Input Delay)**: Kullanıcının ilk etkileşimine verilen yanıt süresi (< 100ms). Büyük JS dosyalarını `lazy load` ile bölün.
 3. **CLS (Cumulative Layout Shift)**: Sayfa düzenindeki beklenmedik kaymalar (< 0.1). Resim ve iframe alanlarına önceden genişlik/yükseklik (width/height) değerleri tanımlayın.
+
+## ⚡ Güncel Performans Becerileri
+
+- **`animation-performance`**: Compositor-only özellikler, ana thread dışı animasyon, jank teşhisi.
+- **`fix-layout-shift`**: CLS, font/görsel yüklemesinde zıplama, tıklama öncesi kayan butonlar.
+- **`performance-and-web-vitals`**: LCP/INP/CLS, Lighthouse, render-blocking kaynaklar.
+- **`headroom`**: Profiler/log çıktısını bağlama almadan önce sıkıştırın.
+
+**Kural**: Optimizasyona ölçümle başlayın; algılanan hız (perceived performance) ile gerçek metrikleri ayrı raporlayın.
+
+---
+

@@ -1,7 +1,7 @@
 ---
 name: aegis-test
 description: "Aegis Quality Assurance & Test-Driven Development Guide. Focuses on TDD cycles (Red-Green-Refactor), unit test generation, Playwright integration, visual diff verification, and load testing (k6)."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "test"
@@ -118,3 +118,15 @@ test('should login and redirect to dashboard', async ({ page }) => {
 - **Testing implementation details**: Kodun nasıl çalıştığını (iç değişkenleri) test etmek yerine ne çıktı verdiğini (davranışını) test edin.
 - **Flaky Tests**: Bazen geçip bazen kalan kararsız testler yazmak. Testlerin zaman aşımları ve ağ gecikmelerinden bağımsız olmasını sağlayın.
 - **No assertions**: Bir testin sadece hata vermeden çalışmasını kontrol edip (`expect` ifadesi olmadan) testi bitirmek.
+
+## 🧪 Güncel Test Becerileri
+
+- **`tdd`**: Red-green-refactor disiplini, entegrasyon testleri, küçük adımlar.
+- **`test-value`**: Yavaş, flaky, tekrar eden veya kırılgan testleri ayıklar; test maliyeti/getirisi dengesi.
+- **`code-review`**: Test değişikliklerini Standart + Spec ekseninde inceler.
+- **`diagnosing-bugs`**: Test kırıldığında hipotez → kanıt döngüsüyle kök nedeni bulur.
+
+**Kural**: Test sayısı değil, yakaladığı regresyon ve geri bildirim hızı ölçülür.
+
+---
+

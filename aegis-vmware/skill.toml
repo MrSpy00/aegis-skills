@@ -1,0 +1,21 @@
+# skill.toml - aegisCode skill loader manifest.
+name = "aegis-vmware"
+version = "1.1.0"
+author = "aegisCode"
+description = "VMware Workstation Pro control plane: MCP servers, vmrest, guest operations, unattended provisioning (including CachyOS TUI), portable VM_ROOT/ISO_LIBRARY setup, diagnostics, and fleet-safe client integration."
+category = "ops"
+enabled = true
+triggers = [
+  "vmware", "vmware workstation", "workstation pro", "vmrun", "vmcli", "vmrest",
+  "sanal makine", "virtual machine", "vmware vm", "guest os", "misafir isletim sistemi",
+  "vm snapshot", "vmware snapshot", "anlik goruntu", "vm clone", "vmware clone",
+  "vmware provision", "vmware kurulum", "open-vm-tools", "vmware tools",
+  "vmware mcp", "vmware skill", "aegis-vmware", "vmware-provision",
+  "vmware health", "vm fleet", "fleet clone", "guest exec", "guest copy",
+  "vmware tools state", "vmware mcp install", "vmrest auth",
+  "vm_root", "iso_library", "iso kutuphanesi", "vm storage", "set-paths",
+  "cachyos installer", "cachyos vm", "unattended linux", "arch installer"
+]
+composes_with = [
+  "aegis-installer", "aegis-devops", "aegis-cybersec", "aegis-agent", "aegis-godskill"
+]

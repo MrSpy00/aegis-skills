@@ -1,7 +1,7 @@
 ---
 name: aegis-saas
 description: "Aegis SaaS Product Engineering Guide. Focuses on subscription billing (Stripe, PayPal), customer onboarding, conversion rate optimization (CRO), analytics event tracking, and core business metrics (MRR, LTV, CAC, Churn)."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "saas"
@@ -81,3 +81,16 @@ router.post('/webhook', express.raw({ type: 'application/json' }), async (req, r
 - **LTV (Lifetime Value)**: `Müşteri Başına Ortalama Gelir / Churn Oranı`.
 - **CAC (Customer Acquisition Cost)**: `Toplam Pazarlama Maliyeti / Edinilen Yeni Müşteri Sayısı`.
 - **Churn Rate**: `Oturum Sürecinde Kaybedilen Müşteri Sayısı / Başlangıçtaki Toplam Müşteri Sayısı`.
+
+## 📈 Güncel Pazarlama ve Büyüme Becerileri (53 beceri)
+
+- **Fiyatlama ve teklif:** `pricing`, `offers`, `paywalls`
+- **Dönüşüm:** `cro`, `signup`, `onboarding`, `popups`
+- **Talep ve içerik:** `copywriting`, `copy-editing`, `content-strategy`, `social`, `emails`
+- **Ölçüm:** `analytics`, `attribution`, `ab-testing`, `conversion-tracking`
+- **Büyüme:** `launch`, `referrals`, `churn-prevention`, `marketing-plan`, `marketing-loops`
+
+**Kural**: Sayı uydurmayın; erişilemeyen veriyi `MISSING` olarak işaretleyin. Fiyat/plan değişikliğinde önce `pricing`, sonra `cro` ve `paywalls` sırasını izleyin.
+
+---
+

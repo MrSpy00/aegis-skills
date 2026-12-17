@@ -1,8 +1,8 @@
 # aegisCode Built-in Skills
 
-Machine-readable registry of the 23 skills (22 built-in + 1 community) shipped with aegisCode.
+Machine-readable registry of the 29 skills (28 built-in + 1 community) shipped with aegisCode.
 Each skill lives in its own directory with a `SKILL.md` (human-readable) and
-optional `skill.toml` (machine-readable manifest for the Rust skill loader).
+`skill.toml` (machine-readable manifest for the Rust skill loader).
 
 ## Categories
 
@@ -11,7 +11,8 @@ optional `skill.toml` (machine-readable manifest for the Rust skill loader).
 |-------|------------------|-------------|
 | [aegis-all](aegis-all/) | aegis, develop, project, feature, system, build, create, implement | Master orchestration; applies unified suite. |
 | [aegis-godskill](aegis-godskill/) | godskill, orchestrate, autonomous, multi-agent, DAG pipeline, meta-skill, quality gate | One-agent army; routes skills, manages tokens, quality gates. |
-| [aegis-agent](aegis-agent/) | agent, subagent, orchestrator, multi-agent, memory system, browser use, CDP, prompt tuning | Multi-agent workflows, memory, browser automation (CDP). |
+| [aegis-agent](aegis-agent/) | agent, subagent, orchestrator, multi-agent, memory system, browser use, CDP, prompt tuning | Multi-agent workflows, memory, knowledge graph, context compression, browser automation. |
+| [aegis-swarm](aegis-swarm/) | swarm, aegis, parallel, multi-agent, subtasks, worktree, orchestration | Parallel multi-agent orchestration with isolated file ownership and worktrees. |
 | [aegis-skillfind](aegis-skillfind/) | skillfind, discover-skills, detect-tech, recommend skill, find skill, scan project, tech stack | Scans project to recommend relevant skills. |
 
 ### Architecture & Engineering
@@ -21,6 +22,7 @@ optional `skill.toml` (machine-readable manifest for the Rust skill loader).
 | [aegis-backend](aegis-backend/) | backend, API, router, middleware, webhook, GraphQL, gRPC, tRPC, REST, dependency injection | REST/GraphQL/gRPC/tRPC, auth, rate-limiting, fp error handling. |
 | [aegis-fullstackengineer](aegis-fullstackengineer/) | fullstack, full-stack, feature dev, end-to-end, frontend backend, API integration | Integrates frontend + backend for unified feature delivery. |
 | [aegis-database](aegis-database/) | database, SQL, schema, PostgreSQL, MySQL, indexing, migration, NoSQL, ORM, Prisma, Drizzle | PostgreSQL/MySQL modeling, indexing, migrations, pooling. |
+| [aegis-arduino](aegis-arduino/) | arduino, esp32, esp32-s3, rp2040, stm32, platformio, arduino-cli, serial, ble, wifi, ota | Embedded firmware router: toolchain discovery, board/pin rules, flash recovery, runtime evidence. |
 
 ### Self-Development & Evolution
 | Skill | Trigger keywords | Description |
@@ -32,22 +34,26 @@ optional `skill.toml` (machine-readable manifest for the Rust skill loader).
 | Skill | Trigger keywords | Description |
 |-------|------------------|-------------|
 | [aegis-analyzer](aegis-analyzer/) | analyze, audit, security, vulnerability, OWASP, static analysis, threat model, penetration test | Security scans, code-smell audit, static analysis, diagnostics. |
+| [aegis-cybersec](aegis-cybersec/) | security, pentest, reverse engineering, CTF, OSINT, malware, ghidra, frida, binary analysis | Offensive security, RE, CTF, forensics, mobile/cloud security router with runtime tool discovery. |
 | [aegis-reviewer](aegis-reviewer/) | review, code review, PR review, quality gate, feedback, pull request, diff review, approve | PR quality gates, style compliance, structured feedback. |
 | [aegis-test](aegis-test/) | test, TDD, unit test, E2E, Playwright, visual regression, QA, jest, vitest, coverage, mock | TDD cycles, unit tests, E2E, visual diff, k6 load testing. |
 | [aegis-cleaner](aegis-cleaner/) | clean, refactor, lint, format, tech debt, code smells, dead code, modernize, migration, dependency audit | Code smells, fp-ts transforms, dead code, dependency audit. |
 | [aegis-eval](aegis-eval/) | eval, evaluate, benchmark, swe-bench, livecodebench, score, pass-at-k, harness, test suite | SWE-bench & LiveCodeBench evaluation harness. |
 
-### Performance & Operations
+### Performance, Fleet & Operations
 | Skill | Trigger keywords | Description |
 |-------|------------------|-------------|
 | [aegis-optimizer](aegis-optimizer/) | optimize, performance, slow, benchmark, caching, load test, profiling, latency, bottleneck, bundle size | Query tuning, bundle reduction, caching, k6, memory leaks. |
 | [aegis-devops](aegis-devops/) | devops, CI/CD, pipeline, Kubernetes, k8s, Docker, GitOps, observability, Helm, ArgoCD, monitoring | Pipelines, containers, K8s, IaC, observability, FinOps. |
 | [aegis-saas](aegis-saas/) | SaaS, billing, Stripe, PayPal, subscription, MRR, LTV, CAC, churn, CRO, onboarding, pricing, revenue | Subscription billing, onboarding, CRO, MRR/LTV/CAC. |
+| [aegis-installer](aegis-installer/) | install, kur, setup, add mcp, skill ekle, fleet, tüm istemciler, all clients, repair, onar, verify, doğrula | Detects every installed AI client and installs/verifies skills, MCP servers and CLI tools across all of them. |
+| [aegis-vmware](aegis-vmware/) | vmware, workstation, vmrest, vmrun, vmcli, snapshot, clone, ovf, provisioning, vm fleet | Portable VMware Workstation Pro control plane for Windows: setup, health, guest ops, and VM fleet workflows. |
 
-### Design & Documentation
+### Design, Game Dev & Documentation
 | Skill | Trigger keywords | Description |
 |-------|------------------|-------------|
-| [aegis-tasarim](aegis-tasarim/) | UI, UX, CSS, animation, 3D, WebGL, Three.js, motion, GSAP, Tailwind, design system, glassmorphism | Premium frontend design, motion principles, Kyle Zantos. |
+| [aegis-tasarim](aegis-tasarim/) | UI, UX, CSS, animation, 3D, WebGL, Three.js, motion, GSAP, Tailwind, design system, glassmorphism | Premium frontend design, motion principles, design tokens, and UI craft. |
+| [aegis-gamedev](aegis-gamedev/) | gamedev, game design, level design, godot, unity, unreal, threejs, phaser, bevy, oyun | Master game-development router: engine fingerprinting, skill routing, asset pipelines, and shipping gates. |
 | [aegis-summary](aegis-summary/) | documentation, README, changelog, Mermaid, ADR, architecture decision, release notes, diagram | README, API docs, design docs, Mermaid diagrams. |
 
 ### Mobile

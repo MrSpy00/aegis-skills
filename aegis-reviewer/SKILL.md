@@ -1,7 +1,7 @@
 ---
 name: aegis-reviewer
 description: "Aegis Code Review Excellence Guide. Governs code review workflows, PR quality gates, performance/security check reviews, code style compliance, and structured feedback comments."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "reviewer"
@@ -71,3 +71,15 @@ Tüm inceleme yorumları, geliştiricinin önceliği net anlayabilmesi için aş
 - [ ] Eklenen veya güncellenen mantıksal akışların birim (unit) testleri yazılmış mı?
 - [ ] Kritik kullanıcı senaryoları E2E testleri ile korunmuş mu?
 - [ ] Uç durumlar (edge cases) ve hata senaryoları test edilmiş mi?
+
+## 🔀 İki Eksenli İnceleme ve Görsel PR
+
+- **`code-review`**: Değişikliği iki eksende paralel inceler — **Standards** (repo'nun belgelenmiş kuralları) ve **Spec** (orijinal issue/istek). PR, branch veya "X'ten beri" incelemelerinde birincil akış budur.
+- **`archify-pr`**: PR'da mimari, akış, şema veya async durum değişikliği varsa görsel walkthrough üretir; yorumlara Camo-güvenli diyagram ekler.
+- **`karpathy-guidelines`**: Aşırı mühendislik, gereksiz soyutlama ve kontrolsüz değişiklikleri yakalamak için davranışsal kontrol listesi.
+- **`headroom`**: Büyük diff/log çıktısını inceleme bağlamına almadan önce sıkıştırın; bulguları dosya:satır ile verin.
+
+**Kural**: İnceleme sonucu her zaman `[CRITICAL]` → `[NITPICK]` ölçeğinde sınıflandırılır ve doğrulanmamış iddia "doğrulanmadı" olarak işaretlenir.
+
+---
+

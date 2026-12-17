@@ -1,0 +1,21 @@
+# skill.toml - aegisCode skill loader manifest.
+name = "aegis-cybersec"
+version = "1.0.0"
+author = "aegisCode"
+description = "Master router for cybersecurity, offensive security, reverse engineering and CTF work: maps any security task to the correct installed skill, MCP server and verified local tool path."
+category = "security"
+enabled = true
+triggers = [
+  "siber güvenlik", "cybersecurity", "pentest", "penetration test", "red team", "offensive",
+  "hacking", "exploit", "vulnerability", "zafiyet", "scan", "tarama", "nmap", "nuclei",
+  "burp", "sqlmap", "xss", "sqli", "idor", "ssrf", "rce", "cve",
+  "reverse engineering", "tersine mühendislik", "ghidra", "ida", "radare2", "rizin", "binary",
+  "malware", "zararlı yazılım", "forensics", "adli bilişim",
+  "ctf", "osint", "threat model", "tehdit modelleme", "attack chain",
+  "apk", "android pentest", "frida", "mobile security", "kubernetes security", "cloud security",
+  "active directory", "kerberos", "entra", "okta", "wifi security", "firmware", "iot security"
+]
+composes_with = [
+  "aegis-installer", "aegis-godskill", "aegis-analyzer", "aegis-reviewer",
+  "reverse-skill-router", "attack-chain", "threat-modeling"
+]

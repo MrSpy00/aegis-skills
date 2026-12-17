@@ -1,7 +1,7 @@
 ---
 name: aegis-fullstackengineer
 description: "Aegis Full-Stack Engineering Guide. Integrates frontend styling/layout (aegis-tasarim) with backend processing (aegis-backend) for unified feature development, routing, state synchronization, and mock integration."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "fullstack"
@@ -60,3 +60,15 @@ export function useCreateUser() {
 - **Duplicated validation**: Backend doğrulamalarını frontend üzerinde birebir kopyalayıp senkronizasyon dışı bırakmak (Ortak şemalar kullanılmalıdır).
 - **Direct database access from frontend**: Güvenlik duvarı olmadan ön yüzden veritabanı sorguları çalıştırmaya çalışmak.
 - **Unmanaged loading states**: API çağrıları esnasında arayüzde yükleniyor (loading) veya hata (error) durumlarını yönetmemek.
+
+## 🎨 Güncel UI ve İnceleme Zinciri
+
+- **UI üretimi:** `design-taste-frontend` (landing/pazarlama), `oil-ui` ve `interface-design` (ürün ekranları)
+- **Tasarım token'ları:** `dembrandt` / `extract-design`
+- **Kalite:** `code-review` (Standart + Spec), `karpathy-guidelines`, `headroom` (büyük çıktı sıkıştırma)
+- **E2E doğrulama:** Playwright MCP + `aegis-test`
+
+**Kural**: Frontend ve backend'i aynı sözleşme (şema/tip) üzerinden bağlayın; UI kararlarını DESIGN.md'ye yazmadan çoğaltmayın.
+
+---
+

@@ -1,7 +1,7 @@
 ---
 name: aegis-analyzer
 description: "Aegis Code Diagnostics & Security Audit Guide. Integrates security scans (OWASP, vulnerabilities), code-smell auditing, static analysis, log tracing, and incident diagnostics."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "analyze"
@@ -96,3 +96,15 @@ Güvenlik ihlali veya kesinti anında aşağıdaki acil müdahale adımları iş
 2. **Kök Neden Analizi (Root Cause Analysis)**: Log toplama platformundan (Loki/Elasticsearch) ihlalin başladığı zaman aralığındaki tüm logları ve istekleri süzün.
 3. **Düzeltme ve Yama (Remediation)**: Güvenlik açığını gideren yamayı hazırlayın, test edin ve CI/CD pipeline üzerinden dağıtın.
 4. **Dokümantasyon (Post-Mortem)**: Olayın nasıl gerçekleştiğini, etkilerini ve gelecekte nasıl önleneceğini anlatan bir Post-Mortem raporu hazırlayın.
+
+## 🔎 Güncel Analiz ve Anlama Becerileri
+
+- **`understand`**: Kod tabanı bilgi grafiği; saldırı yüzeyi ve veri akışlarını görselleştirme.
+- **`graphify`**: Yerel, deterministik bağımlılık grafiği; büyük repolarda hızlı keşif.
+- **`code-review`**: Güvenlik bulgularını Standart + Spec ekseninde sınıflandırma.
+- **`karpathy-guidelines`**: Gereksiz karmaşıklık ve varsayım hatalarını yakalama.
+
+**Kural**: Güvenlik bulgusu kanıt (dosya:satır, komut çıktısı, PoC) olmadan raporlanmaz.
+
+---
+

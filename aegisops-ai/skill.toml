@@ -1,0 +1,9 @@
+# skill.toml - aegisCode skill loader manifest.
+name = "aegisops-ai"
+version = "1.0.0"
+author = "aegisCode"
+description = "Autonomous DevSecOps and FinOps guardrails: Linux kernel patch audit, Terraform cost drift, and Kubernetes compliance review."
+category = "ops"
+enabled = true
+triggers = ["devsecops", "finops", "kernel patch", "terraform cost", "cost drift", "kubernetes compliance", "k8s audit", "guardrails", "cost optimization", "compliance"]
+composes_with = ["aegis-devops", "aegis-analyzer", "aegis-optimizer"]

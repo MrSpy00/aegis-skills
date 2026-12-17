@@ -1,7 +1,7 @@
 ---
 name: aegis-godskill
 description: "The Ultimate Meta-Skill and One-Agent Army Orchestrator. Dynamically scans projects, discovers and routes specialized skills, coordinates multi-agent DAG pipelines, integrates MCP servers, manages token-context engineering, and enforces strict quality gates with self-healing recovery loops."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "godskill"
@@ -169,3 +169,39 @@ No implementation is considered complete without passing through the four Aegis 
 - **Prompt Blending**: Mixing user query instructions with system-level engineering rules, causing instruction drift.
 - **Infinite Loop Chains**: Allowing workers to call other workers without depth-limits, creating recursive token loops.
 - **Unverified Merging**: Blindly applying a subagent's output without running Gate 2 (Compilation) and Gate 4 (Testing) on the diff.
+
+## 🌐 Genişletilmiş Yönlendirme — Ekosistem Yetenekleri
+
+Ek Aegis uzmanlık becerilerini görev tipine göre yönlendirin:
+
+| Görev | Beceri |
+|---|---|
+| Gömülü firmware, Arduino/ESP32, pin/board sorunları | `aegis-arduino` |
+| Pentest, RE, CTF, malware, OSINT, mobil/cloud güvenliği | `aegis-cybersec` |
+| Oyun, level, oynanış, engine (Godot/Unity/Unreal) | `aegis-gamedev` |
+| VMware Workstation Pro, vmrest/vmrun/OVF ve VM filosu | `aegis-vmware` |
+| Paralel çoklu ajan, worktree, dosya sahipliği | `aegis-swarm` |
+| Ajan bellek, prompt, CDP tarayıcı | `aegis-agent` |
+| Benchmark / pass@k değerlendirme | `aegis-eval` |
+| LLM sağlayıcı, maliyet, yönlendirme | `aegis-provider` |
+| Kendi kaynak kodunu kontrollü evrimle geliştirme | `aegis-selfdev` |
+| Çok repolu workspace işlemleri | `aegis-workspace` |
+| Fleet kurulum / MCP / skill senkronu | `aegis-installer` |
+| Projeye göre beceri keşfi | `aegis-skillfind` |
+| DevSecOps / FinOps guardrail | `aegisops-ai` |
+
+### Yeni ekosistem kısayolları
+
+| İhtiyaç | Beceri |
+|---|---|
+| Kod tabanı bilgi grafiği | `understand`, `graphify` |
+| Büyük log/JSON/bağlam sıkıştırma | `headroom` |
+| İki eksenli inceleme (Standart + Spec) | `code-review` |
+| UI/stil craft | `design-taste-frontend`, `oil-ui`, `interface-design` |
+| Diyagram | `archify`, `diagram-design` |
+| PPTX sunum | `ppt-master` |
+| Pazarlama planı | `marketing-plan` + ilgili `marketingskills` |
+| Son 30 gün araştırması | `last30days` |
+
+---
+

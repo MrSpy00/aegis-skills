@@ -1,7 +1,7 @@
 ---
 name: aegis-summary
 description: "Aegis System Documentation & Summary Guide. Automates README orchestration, API documentation, design documents, release notes, commit rules, and Mermaid architectural diagrams."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "summary"
@@ -60,3 +60,15 @@ Tüm commit mesajları sürüm yönetimi (changelog automation) için şu şablo
 - `fix(scope): ...` -> Hata düzeltme.
 - `docs(scope): ...` -> Dokümantasyon güncelleme.
 - `refactor(scope): ...` -> Ne özellik ne hata düzeltmesi olan kod yapılandırma.
+
+## 📊 Diyagram ve Sunum Üretimi (Güncel)
+
+- **`archify`**: Kod veya gereksinimden doğrulanmış mimari, sequence, ERD, lifecycle diyagramları; etkileşimli HTML + koyu/açık tema + PNG/SVG/WebM dışa aktarma. Repository kanıtına dayalı diyagram için birincil seçim.
+- **`diagram-design`**: Marka kimliğine uygun, tek sayfalık yüksek kalite diyagramlar (flow, timeline, quadrant, Wardley, Sankey ve daha fazlası); `draw.io`/Mermaid/Excalidraw içe aktarma.
+- **`ppt-master`**: Düzenlenebilir PPTX sunum üretimi, mevcut şablon doldurma ve slayt yeniden kurgulama. Dokümantasyonun sunum çıktısı gerektiğinde kullanın.
+- **`dembrandt`**: README/DESIGN.md'yi marka token'larıyla hizalı tutmak için canlı siteden renk/tipografi/spacing çıkarır.
+
+**Kural**: Mermaid hızlı taslak için; `archify`/`diagram-design` ise teslim edilecek görsel için. Aynı diyagramı iki araçla üretip tutarsız bırakmayın.
+
+---
+

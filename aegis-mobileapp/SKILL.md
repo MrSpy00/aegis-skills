@@ -1,7 +1,7 @@
 ---
 name: aegis-mobileapp
 description: "Aegis Mobile App Engineering Guide. Covers iOS native (SwiftUI/UIKit), Android native (Compose/XML), cross-platform architectures (Expo, React Native, Flutter), state management, native bridges, and mobile UI verification."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "mobile"
@@ -61,3 +61,15 @@ final class TaskItem {
 - **Certificate Pinning**: Man-in-the-middle (MITM) saldırılarını engellemek için HTTP istemcisinde SSL sertifika doğrulamasını (pinning) zorunlu tutun.
 - **Secure Storage**: Hassas verileri (şifre, token) iOS'ta `Keychain`, Android'de ise `EncryptedSharedPreferences` içinde saklayın.
 - **WebView Güvenliği**: WebView içinde JavaScript execution izinlerini en aza indirin ve harici link yönlendirmelerini sıkı denetleyin.
+
+## 📱 Güncel Mobil Beceriler
+
+- **`animate-expo`**: React Native/Expo animasyonları, gesture, sheet, ekran geçişi, haptik.
+- **`mobile-native`**: Web uygulamasını telefonda yerel hissettiren CSS/meta düzeltmeleri (hover, 100vh, zoom, safe-area).
+- **`gestures`**: 1:1 parmak takibi, kesilebilir sürükleme/swipe.
+- **`better-accessibility`**: Dokunma hedefleri, odak, ekran okuyucu.
+
+**Kural**: Mobil davranışı masaüstü tarayıcıda varsaymayın; gerçek cihaz veya emülatörde doğrulayın (`artemis` MCP).
+
+---
+

@@ -1,7 +1,7 @@
 ---
 name: aegis-skillfind
 description: "Aegis Project Skill Discovery Guide. Scans project structure (package.json, imports, folders) to automatically discover and recommend relevant Aegis skills for the current workspace."
-version: 2.0.0
+version: 2.1.0
 author: aegisCode
 triggers:
   - "skillfind"
@@ -43,6 +43,14 @@ Aşağıdaki eşleştirme mantığına göre projenizi analiz edin:
 | `terraform`, `.tf`, `Pulumi.yaml` | Infrastructure as Code | **aegis-devops**, **aegis-architect** |
 | `@playwright/test`, `cypress` | E2E Testing Frameworks | **aegis-test** |
 | `@stripe/stripe-js`, `stripe` | Payment Integration | **aegis-saas** |
+| `DESIGN.md`, `components.json`, Tailwind token'ları | Tasarım sistemi | **aegis-tasarim**, `design-taste-frontend`, `oil-ui`, `interface-design` |
+| `.ua/`, `knowledge-graph.json`, büyük monorepo | Kod tabanı grafiği | `understand`, `graphify` |
+| `*.pptx`, `slides/`, `deck/`, sunum isteği | Sunum üretimi | `ppt-master` |
+| `pricing`, `landing`, `campaign`, `seo` içerikleri | Pazarlama | `pricing`, `cro`, `copywriting`, `analytics` |
+| `docs/architecture`, `*.mmd`, `diagrams/` | Diyagram | `archify`, `diagram-design` |
+| `research/`, `papers/`, `notes/` | Araştırma | `research`, `last30days` |
+| `cv/`, `resume/`, iş ilanı URL'si | Kariyer | `career-ops` |
+
 | `nx.json`, `turbo.json` | Monorepo Orchestrators | **aegis-architect** |
 
 ---
