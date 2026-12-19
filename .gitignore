@@ -16,3 +16,14 @@ node_modules/
 # Python
 __pycache__/
 *.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment and build output
+.env
+.env.*
+dist/
+build/
+*.log
+*.tmp
